@@ -1,0 +1,26 @@
+[
+  {
+    "name": "sniplite_ocr.zip",
+    "hash": "95f755e54b201f0276e6e024300ff9185486774301cdfdeae57dc874caffb29e",
+    "url": "https://github.com/MrTangLuyao/sniplite/releases/download/ocr-2/sniplite_ocr.zip",
+    "length": 11985367
+  },
+  {
+    "name": "sniplite_ocr_macos_arm64.zip",
+    "hash": "02cb21163e98f46fb746a5580d4b64b060cff6e8f794a536e22ae6280ec86c8b",
+    "url": "https://github.com/MrTangLuyao/sniplite/releases/download/ocr-2/sniplite_ocr_macos_arm64.zip",
+    "length": 15782494
+  },
+  {
+    "name": "PP-OCRv6_rec_small.onnx",
+    "hash": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx",
+    "length": 21234383
+  },
+  {
+    "name": "korean_PP-OCRv5_rec_mobile.onnx",
+    "hash": "cd6e2ea50f6943ca7271eb8c56a877a5a90720b7047fe9c41a2e541a25773c9b",
+    "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv5/rec/korean_PP-OCRv5_rec_mobile.onnx",
+    "length": 13488748
+  }
+]

@@ -1,0 +1,1 @@
+sniplite-ocr resources
