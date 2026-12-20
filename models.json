@@ -12,6 +12,12 @@
     "length": 15782494
   },
   {
+    "name": "sniplite_ocr_macos_x86_64.zip",
+    "hash": "35b4297fa2f8af120cf82837dd0d708edb891eb188b0df5af59e7bf19a0fa6f4",
+    "url": "https://github.com/MrTangLuyao/sniplite-ocr/releases/download/ocr-2/sniplite_ocr_macos_x86_64.zip",
+    "length": 17212138
+  },
+  {
     "name": "PP-OCRv6_rec_small.onnx",
     "hash": "6f327246b50388f3c176ae304bd95767ea6dc0c9ae92153ef8cbe210b3c14884",
     "url": "https://www.modelscope.cn/models/RapidAI/RapidOCR/resolve/v3.10.0/onnx/PP-OCRv6/rec/PP-OCRv6_rec_small.onnx",
